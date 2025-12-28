@@ -1,0 +1,7 @@
+{
+  "name": "Save Birds Army",
+  "description": "A professional bird rescue coordination platform with emergency call features, rescue request forms, and AI-powered bird identification and care advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
